@@ -1,5 +1,9 @@
 # gohatch
 
+> [!NOTE]
+> This project is archived and no longer maintained.
+> [Focusing Again](https://someonewho.codes/focusing-again/) gives the reason.
+
 <a href="https://github.com/oliverandrich/gohatch/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/oliverandrich/gohatch/ci.yml?branch=main&label=CI&style=for-the-badge" alt="CI"></a>
 <a href="https://github.com/oliverandrich/gohatch/releases"><img src="https://img.shields.io/github/v/release/oliverandrich/gohatch?style=for-the-badge" alt="Release"></a>
 <a href="https://go.dev/"><img src="https://img.shields.io/github/go-mod/go-version/oliverandrich/gohatch?style=for-the-badge" alt="Go Version"></a>
